@@ -17,6 +17,9 @@ After typing the source and destination locations and directions are displayed o
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Route%20Details.png">
 
 Along with the directions from source to destination, the weather at both the locations will also be displayed along with the direction. The weather is displayed using the openweather API.
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Weather%20Details.png">
+
+Here is the view of both the directions and weather at a time:
 <img src="">
 
 
