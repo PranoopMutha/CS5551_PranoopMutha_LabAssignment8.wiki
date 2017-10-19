@@ -20,7 +20,7 @@ Along with the directions from source to destination, the weather at both the lo
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Weather%20Details.png">
 
 Here is the view of both the directions and weather at a time:
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Weather%20and%20Route.png">
 
 
 
