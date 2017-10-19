@@ -14,7 +14,7 @@ The Search option of the Destination comprises of the auto-complete feature and 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Destination%20Selection.png">
 
 After typing the source and destination locations and directions are displayed on the map:
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Route%20Details.png">
 
 Along with the directions from source to destination, the weather at both the locations will also be displayed along with the direction. The weather is displayed using the openweather API.
 <img src="">
