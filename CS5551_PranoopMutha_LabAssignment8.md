@@ -8,10 +8,10 @@ The Main page of the web application is as below:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Home%20Page.png">
 
 The Search option of the Source comprises of the auto complete feature and it is displayed as below:
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Source%20Selection.png">
 
 The Search option of the Destination comprises of the auto-complete feature and it is displayed as below:
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Destination%20Selection.png">
 
 After typing the source and destination locations and directions are displayed on the map:
 <img src="">
