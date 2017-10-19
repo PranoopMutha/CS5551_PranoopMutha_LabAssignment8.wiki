@@ -2,9 +2,24 @@ This Wiki encloses the development information and the Screenshots of Lab Assign
 
 Lab Assignment 8 is a Mashup of at least two Rest API services. The web application is about getting the source to destination directions with the weather information of both the locations.
 
-My web application has different web pages and their functionality is explained below in detail.
+My web application has different web pages and their functionality is explained below in detail:
 
 The Main page of the web application is as below:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment8/blob/master/Documentation/Home%20Page.png">
+
+The Search option of the Source comprises of the auto complete feature and it is displayed as below:
+<img src="">
+
+The Search option of the Destination comprises of the auto-complete feature and it is displayed as below:
+<img src="">
+
+After typing the source and destination locations and directions are displayed on the map:
+<img src="">
+
+Along with the directions from source to destination, the weather at both the locations will also be displayed along with the direction. The weather is displayed using the openweather API.
+<img src="">
+
+
+
 
 
